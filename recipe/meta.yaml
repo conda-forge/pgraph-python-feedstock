@@ -1,5 +1,5 @@
 {% set name = "pgraph-python" %}
-{% set version = "1.0.0" %}
+{% set version = "1.1.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: f5bc1c3ecc3c11cc3619e7a8bd82ad1bf17bf3888ffb7c06b1709cd010f7d407
+  sha256: 46980c2d6b2515478c70263a1a19b40337f45af0cb1bad6e813a066035859097
 
 build:
   number: 0
